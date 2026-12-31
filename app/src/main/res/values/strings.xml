@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Uy Studio</string>
+    <string name="action_menu">Menu</string>
+    <string name="action_undo">Desfazer</string>
+    <string name="action_redo">Refazer</string>
+    <string name="action_select">Selecionar</string>
+    <string name="action_move">Mover</string>
+    <string name="action_rotate">Rotacionar</string>
+    <string name="action_scale">Escalar</string>
+    <string name="action_edit">Editar</string>
+    <string name="action_sculpt">Escultura</string>
+    <string name="action_materials">Materiais</string>
+    <string name="action_render">Render</string>
+    <string name="action_play">Reproduzir animação</string>
+    <string name="action_settings">Configurações</string>
+    <string name="action_more">Mais opções</string>
+    <string name="rail_modeling">Modelagem</string>
+    <string name="rail_sculpt">Escultura</string>
+    <string name="rail_texture">Textura</string>
+    <string name="rail_lighting">Iluminação</string>
+    <string name="rail_camera">Câmera</string>
+    <string name="rail_add">Adicionar</string>
+    <string name="panel_hierarchy">Hierarquia</string>
+    <string name="panel_properties">Propriedades</string>
+    <string name="section_transform">Transformação</string>
+    <string name="section_material">Material</string>
+    <string name="label_position">Posição</string>
+    <string name="label_rotation">Rotação</string>
+    <string name="label_scale">Escala</string>
+    <string name="mode_prefix">Modo:</string>
+    <string name="mode_object">Objeto</string>
+    <string name="mode_vertex">Vértice</string>
+    <string name="mode_edge">Aresta</string>
+    <string name="mode_face">Face</string>
+    <string name="camera_perspective">Perspectiva</string>
+    <string name="camera_orthographic">Ortográfica</string>
+    <string name="default_material">Material padrão</string>
+    <string name="close_panel">Fechar painel</string>
+    <string name="toggle_visibility">Alternar visibilidade</string>
+    <string name="toggle_lock">Alternar bloqueio</string>
+    <string name="animation_title">Animação</string>
+    <string name="projects_title">Projetos</string>
+    <string name="import_export_title">Importar e Exportar</string>
+    <string name="history_title">Histórico</string>
+    <string name="back">Voltar</string>
+</resources>

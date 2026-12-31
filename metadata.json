@@ -1,0 +1,6 @@
+{
+  "name": "Uy Studio",
+  "description": "Editor e modelador 3D mobile completo com modelagem poligonal, escultura digital, materiais, iluminação, animação e exportação OBJ/GLB/glTF/STL.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
